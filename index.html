@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Lucio y Vilma</title>
+<meta name="claude:search" content="Álbum de fotos de boda en una sola página, con un muro de fotos al estilo Pinterest. Los invitados abren cada foto en grande sobre un fondo vino borroso, la ven en blanco y negro y la descargan. Portada con collage sobre rosa, una página editorial de tres fotos con una dedicatoria y detalles color vino. También: galería de boda, catálogo de fotos de evento.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%236d1730' d='M12 20S4 15 4 9a4.3 4.3 0 0 1 8-2 4.3 4.3 0 0 1 8 2c0 6-8 11-8 11z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=EB+Garamond:ital@0;1&family=Figtree:wght@400;500;600&family=Great+Vibes&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d11);--ink:light-dark(#2c1118,#fbe9ea);--soft:light-dark(#75525a,#d3aeb4);--rosa:light-dark(#f6d5d8,#4a1a27);--chip:light-dark(#f7ecec,#35161f);--vino:#6d1730;--sel:light-dark(#6d1730,#f6d5d8);--selink:light-dark(#fff,#4a1022)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--sel);outline-offset:3px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}
+
+header{background:var(--rosa);padding:clamp(24px,4vw,56px) max(4vw,16px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,4vw,64px);align-items:center}
+header h1{font-size:clamp(52px,8.4vw,124px);line-height:.92}
+header h1 i{display:block;font-size:.62em;line-height:1}
+header p{margin-top:22px;max-width:34ch;font-size:17px}
+.go{display:inline-flex;align-items:center;min-height:48px;margin-top:26px;padding:0 24px;border-radius:99px;background:var(--sel);color:var(--selink);font-weight:600;text-decoration:none}
+.collage{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1.25fr 1fr;gap:12px;height:clamp(340px,46vw,640px)}
+.collage button{padding:0;overflow:hidden;border-radius:20px}
+.collage button:first-child{grid-row:span 2;border-radius:999px 999px 20px 20px}
+.collage img{width:100%;height:100%;object-fit:cover}
+
+#historia{max-width:1120px;margin:auto;padding:clamp(40px,7vw,104px) max(4vw,16px) clamp(56px,8vw,120px);display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:clamp(8px,1vw,14px) 0;font-family:"EB Garamond",Garamond,Georgia,serif}
+#historia button{display:block;padding:0;width:100%;height:100%;overflow:hidden}
+#historia img{width:100%;height:100%;object-fit:cover}
+#historia button:focus-visible{outline-offset:-5px;outline-color:#fff}
+.h1{grid-column:1/23;aspect-ratio:2.13;position:relative}
+.h1 ul{position:absolute;z-index:1;inset:auto 5% 7%;margin:0;padding:0;list-style:none;display:flex;justify-content:space-between;color:#fff;font-size:clamp(15px,2vw,24px);line-height:1.2;pointer-events:none}
+.voto{grid-column:1/11;align-self:center;text-align:right;padding:16px clamp(14px,2.4vw,30px) 16px 0;font-size:clamp(16px,1.75vw,20px);line-height:1.4;text-wrap:balance}
+.h2{grid-column:11/23;aspect-ratio:1.38;position:relative}
+.h2 button,.h3 button{position:absolute;inset:0}
+.h3{grid-column:3/25;aspect-ratio:2.13;position:relative}.h3 img{filter:grayscale(1)}
+.tit{grid-column:1/-1;font-variation-settings:"opsz" 30;position:relative;z-index:1;pointer-events:none;text-align:center;text-transform:uppercase;font-size:clamp(50px,13.5vw,158px);line-height:1;margin-top:calc(-.5em - clamp(8px,1vw,14px))}
+.tit span{display:block}
+/* La mitad que pisa la foto va en blanco y la otra en vino. */
+.tit .a{background:linear-gradient(#fff 50%,var(--sel) 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tit .b{color:var(--sel);margin-top:-.06em}
+.tit small{font-size:.3em;font-style:italic;text-transform:none;vertical-align:.62em;margin-right:.25em}
+.firma{grid-column:1/-1;text-align:center;margin-top:18px;font-size:clamp(18px,2vw,24px);line-height:1.35}
+.firma i{display:block;color:var(--soft)}
+header time,.firma time{display:block;font-family:"Great Vibes","Snell Roundhand",cursive;line-height:1.3;color:var(--sel)}
+header time{font-size:clamp(40px,5vw,64px)}
+.firma time{font-size:clamp(48px,7vw,88px);margin:6px 0}
+
+main{padding:10px max(2.4vw,12px) 72px;max-width:1720px;margin:auto}
+#muro{display:flex;gap:var(--g);--g:clamp(10px,1.2vw,18px);align-items:flex-start}
+#muro>div{flex:1;display:grid;gap:var(--g)}
+figure{margin:0;position:relative;border-radius:18px;overflow:hidden;background:var(--chip)}
+figure .ver{display:block;width:100%;padding:0}
+figure img{width:100%;height:auto;transition:transform .6s}
+figure .ver:focus-visible{outline-offset:-5px;outline-color:#fff}
+@media(hover:hover){figure:hover img{transform:scale(1.035)}}
+
+footer{background:var(--vino);color:#fff;padding:clamp(56px,9vw,120px) max(5vw,16px) 28px;text-align:center}
+footer h2{font-size:clamp(38px,6vw,76px)}
+footer h2+p{margin:20px auto 0;max-width:46ch;font-size:17px}
+footer small{display:block;margin-top:clamp(48px,7vw,90px);font-size:13px;color:#f3cfd4}
+
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:linear-gradient(#3a0718b3,#5a0f2780 22%,#5a0f2780 74%,#3a0718c7);-webkit-backdrop-filter:blur(12px) brightness(.62) saturate(1.3);backdrop-filter:blur(12px) brightness(.62) saturate(1.3);color:#fff}
+dialog::backdrop{background:none}
+dialog :focus-visible{outline-color:#fff}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.top,.bot{display:flex;align-items:center;gap:10px;padding:12px 16px}
+.top span{margin-right:auto;font-variant-numeric:tabular-nums}
+.r{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50%;background:#ffffff2e;transition:background .2s}
+.r:hover{background:#ffffff4d}
+#bn{min-height:46px;padding:0 18px;border-radius:99px;background:#ffffff2e;font-weight:600}
+#bn[aria-pressed=true]{background:#fff;color:#111}
+#tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#tira::-webkit-scrollbar{display:none}
+#tira div{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding:0 12px;height:100%}
+#tira img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 18px 60px #1d020a80}
+.bot{justify-content:center;gap:14px;padding:16px 16px 20px}
+#bajar{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;min-width:216px;padding:0 26px 0 22px;border-radius:99px;background:#fff;color:#6d1730;font-weight:600;box-shadow:0 8px 28px #1d020a59;transition:background .2s,transform .2s}
+#bajar:hover{background:#f6d5d8;transform:translateY(-1px)}#bajar:active{transform:none}
+#bajar[aria-busy=true]{pointer-events:none;opacity:.8}
+#bajar .fl{transition:transform .25s}#bajar:hover .fl{transform:translateY(2px)}
+#pista{max-width:210px;text-align:center;font-size:15px;line-height:1.35}
+@media(max-width:640px){
+.voto{grid-column:1/-1;text-align:center;padding:16px 0}.h2{grid-column:3/25}header{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:18px}
+.collage{order:-1;height:min(108vw,54vh)}header p{margin:14px auto 0}.go{margin-top:18px}header h1{font-size:clamp(50px,16vw,76px)}figure{border-radius:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}figure img,#bajar,#bajar .fl{transition:none}}
+#panel{margin:16px max(4vw,16px);padding:14px;border:2px dashed var(--sel);border-radius:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#panel[hidden]{display:none}#panel button,.ctl button{padding:10px 14px;border-radius:99px;background:var(--chip);font-weight:600}
+#aviso{flex-basis:100%;margin:0}.gris{filter:grayscale(1)}
+#muro.edit{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.edit .ver img{aspect-ratio:1;object-fit:cover}.ctl{display:flex;flex-wrap:wrap;gap:4px;padding:6px}.ctl button{padding:7px 9px;font-size:13px;background:#8883}
+.ctl button[aria-pressed=true]{background:var(--sel);color:#fff}.oculta img{opacity:.3}
+</style></head><body>
+<header>
+  <div><h1>Lucio <i>y Vilma</i></h1>
+  <p><time datetime="2026-08-08">08/08/2026</time></p>
+  <p>Gracias por acompañarnos. Aquí están las fotos de nuestra boda, para que las revivan y guarden las suyas.</p>
+  <a class="go" href="#fotos">Ver las fotos</a></div>
+  <div class="collage" id="collage"></div>
+</header>
+<section id="historia" aria-label="Nuestra historia">
+  <div class="h1"></div>
+  <p class="voto">Después de tantos años compartiendo momentos, superando dificultades y construyendo una historia juntos, hoy vuelven a celebrar el amor que los ha mantenido unidos. Porque el verdadero amor no se mide por el tiempo, sino por las veces que se eligen, se apoyan y siguen caminando de la mano. Que esta nueva celebración sea un recordatorio de todo lo vivido y de todo lo hermoso que aún está por venir. Que nunca falten las razones para seguir amándose y eligiéndose cada día.</p>
+  <div class="h2"></div>
+  <div class="h3"></div>
+  <p class="firma">Lucio y Vilma <time datetime="2026-08-08">08/08/2026</time> <i>Un solo día, y toda una vida por delante.</i></p>
+</section>
+<div id="panel" hidden>
+  <button id="editar">Editar mis fotos</button>
+  <button id="subir" hidden>Subir fotos</button>
+  <button id="muestra" hidden>Ocultar fotos de muestra</button>
+  <input id="archivos" type="file" accept="image/*" multiple hidden>
+  <p id="aviso" role="status">Solo tú y tus editores ven este panel.</p>
+</div>
+<main id="fotos"><div id="muro"></div></main>
+<footer><h2>Gracias por estar ahí</h2></footer>
+<dialog id="visor" aria-label="Foto en grande">
+  <div class="top"><span id="cuenta"></span><button class="r" id="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="tira"></div>
+  <div class="bot"><button class="r" id="ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="bajar"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fl" d="M12 3v11M7.5 10l4.5 4.5 4.5-4.5"/><path d="M4 16v2.5A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V16"/></svg><span id="btxt" aria-live="polite">Descargar foto</span></button><p id="pista" hidden></p><button class="r" id="sig" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</dialog>
+<script src="fotos.js"></script>
+<script>{
+// Las fotos viven en fotos.js: archivo, ancho, alto, momento y descripción.
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt()};`);
+const BASE=FOTOS.map(f=>({id:f.a,w:f.w,h:f.h,d:f.d,g:'fotos/grande/'+f.a,m:'fotos/muro/'+f.a,b:'fotos/bn/'+f.a}));
+let cfg={fotos:[],portada:PORTADA,historia:HISTORIA},lista=[],vista=[],cols=0,pos=0,edit=false,db=null,assets=null;
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const src=(f,k)=>f.bn?(k==='m'?f.m:f.b):f[k];
+const img=(f,k,extra='')=>`<img src="${esc(src(f,k))}" class="${f.bn&&k==='m'?'gris':''}" alt="${esc(f.d)}" ${extra}>`;
+const boton=f=>`<button data-a="${esc(f.id)}" aria-label="Ver: ${esc(f.d)}">${img(f,'g')}</button>`;
+function armar(){
+  const base=new Map(BASE.map(f=>[f.id,f]));
+  lista=cfg.fotos.map(x=>({...base.get(x.id),...x})).filter(f=>f.g);
+  for(const f of BASE)if(!lista.some(x=>x.id===f.id))lista.push({...f});
+  vista=lista.filter(f=>!f.oculta);
+  const elegir=(ids,n)=>[...new Set([...ids.map(i=>vista.find(f=>f.id===i)).filter(Boolean),...vista])].slice(0,n);
+  $('collage').innerHTML=elegir(cfg.portada,3).map(boton).join('');
+  const tres=elegir(cfg.historia,3);
+  [1,2,3].forEach((n,i)=>{const c=document.querySelector('.h'+n);c.querySelector('button')?.remove();if(tres[i])c.insertAdjacentHTML('afterbegin',boton(tres[i]))});
+  pintar();
+}
+const numCols=()=>{const w=$('muro').clientWidth;return w<620?2:w<960?3:w<1320?4:5};
+const foto=f=>`<figure class="${f.oculta?'oculta':''}"><button class="ver" data-a="${esc(f.id)}" aria-label="Ver: ${esc(f.d)}">${img(f,'m',`width="${f.w}" height="${f.h}" loading="lazy"`)}</button>${edit?`<div class="ctl" data-id="${esc(f.id)}"><button data-op="antes" aria-label="Mover antes">◀</button><button data-op="despues" aria-label="Mover después">▶</button><button data-op="bn" aria-pressed="${!!f.bn}">B/N</button><button data-op="portada">A portada</button><button data-op="historia">A sección 2</button><button data-op="oculta">${f.oculta?'Mostrar':'Quitar'}</button></div>`:''}</figure>`;
+function pintar(){
+  cols=numCols();$('muro').className=edit?'edit':'';
+  if(edit){$('muro').innerHTML=lista.map(foto).join('');return}
+  const alto=Array(cols).fill(0),h=Array(cols).fill('');
+  for(const f of vista){const c=alto.indexOf(Math.min(...alto));alto[c]+=f.h/f.w+.03;h[c]+=foto(f)}
+  $('muro').innerHTML=h.map(x=>`<div>${x}</div>`).join('');
+}
+const aviso=t=>$('aviso').textContent=t;
+let cola=Promise.resolve();
+function guardar(){
+  cfg.fotos=lista.map(f=>f.id.startsWith('n')?{id:f.id,w:f.w,h:f.h,d:f.d,g:f.g,m:f.m,b:f.b,bn:!!f.bn,oculta:!!f.oculta}:{id:f.id,bn:!!f.bn,oculta:!!f.oculta});
+  armar();aviso('Guardando…');
+  const copia=JSON.parse(JSON.stringify(cfg));
+  cola=cola.then(()=>db.doc('album/orden').set(copia)).then(()=>aviso('Cambios guardados.'),()=>aviso('No se pudo guardar. Recarga la página e inténtalo otra vez.'));
+}
+function operar(id,op){
+  const i=lista.findIndex(f=>f.id===id),f=lista[i];
+  if(op==='antes'||op==='despues'){const j=i+(op==='antes'?-1:1);if(!lista[j])return;[lista[i],lista[j]]=[lista[j],f]}
+  else if(op==='bn'||op==='oculta')f[op]=!f[op];
+  else cfg[op]=[id,...cfg[op].filter(x=>x!==id)].slice(0,3);
+  guardar();
+}
+// Mejora automática de luz y contraste antes de subir.
+async function preparar(file){
+  const im=await createImageBitmap(file,{imageOrientation:'from-image'});
+  const lienzo=max=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);return c};
+  const g=lienzo(2000),x=g.getContext('2d'),px=x.getImageData(0,0,g.width,g.height),p=px.data;
+  const hist=Array(256).fill(0),luz=i=>Math.round(.299*p[i]+.587*p[i+1]+.114*p[i+2]);
+  for(let i=0;i<p.length;i+=4)hist[luz(i)]++;
+  const perc=q=>{let s=0;for(let v=0;v<256;v++){s+=hist[v];if(s>=g.width*g.height*q)return v}return 255};
+  const bajo=Math.min(perc(.005),30),alto=Math.max(perc(.995),225),estira=v=>Math.min(Math.max((v-bajo)/(alto-bajo),0),1);
+  const medio=Math.min(Math.max(estira(perc(.5)),.05),.95),gamma=Math.min(Math.max(Math.log(135/255)/Math.log(medio),.8),1.25);
+  const tabla=Array.from({length:256},(_,v)=>{let y=estira(v)**gamma*255;return y>205?205+(y-205)*.9:y});
+  for(let i=0;i<p.length;i+=4)for(let k=0;k<3;k++)p[i+k]=tabla[p[i+k]];
+  x.putImageData(px,0,0);
+  const chico=document.createElement('canvas'),k=Math.min(1,720/g.width);chico.width=g.width*k;chico.height=g.height*k;chico.getContext('2d').drawImage(g,0,0,chico.width,chico.height);
+  const blob=c=>new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(),'image/jpeg',.86));
+  const color=await blob(g),m=await blob(chico);
+  for(let i=0;i<p.length;i+=4)p[i]=p[i+1]=p[i+2]=luz(i);
+  x.putImageData(px,0,0);
+  return {w:g.width,h:g.height,blobs:[color,m,await blob(g)]};
+}
+$('archivos').onchange=async e=>{
+  const fs=[...e.target.files];e.target.value='';let fallos=0;
+  for(const [n,file] of fs.entries()){
+    aviso(`Subiendo ${n+1} de ${fs.length}…`);
+    try{
+      const r=await preparar(file),u=[];
+      for(const b of r.blobs)u.push((await assets.upload(b)).url);
+      lista.push({id:'n'+Date.now()+n,w:r.w,h:r.h,d:'Foto de la celebración',g:u[0],m:u[1],b:u[2]});
+      guardar();
+    }catch{fallos++}
+  }
+  cola.then(()=>aviso(fallos?`${fallos} foto(s) no se pudieron subir. Prueba con JPG o PNG.`:'Fotos subidas.'));
+};
+$('subir').onclick=()=>$('archivos').click();
+$('muestra').onclick=()=>{lista.forEach(f=>{if(!f.id.startsWith('n'))f.oculta=true});guardar()};
+$('editar').onclick=()=>{edit=!edit;$('editar').textContent=edit?'Terminar edición':'Editar mis fotos';$('subir').hidden=$('muestra').hidden=!edit;pintar()};
+function estado(){if(!vista[pos])return;$('cuenta').textContent=`${pos+1} de ${vista.length}`;if($('bajar').ariaBusy!=='true')$('btxt').textContent='Descargar foto'}
+function ir(i,suave=true){suave=suave&&i>=0&&i<vista.length;pos=(i+vista.length)%vista.length;$('tira').scrollTo({left:pos*$('tira').clientWidth,behavior:suave&&!quieto?'smooth':'instant'});estado()}
+function abrir(a){
+  const i=vista.findIndex(f=>f.id===a);if(i<0)return;
+  $('tira').innerHTML=vista.map(f=>`<div>${img(f,'g','loading="lazy"')}</div>`).join('');
+  $('visor').showModal();document.body.style.overflow='hidden';ir(i,false);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.op)operar(b.parentElement.dataset.id,b.dataset.op);
+  else if(b.dataset.a)abrir(b.dataset.a);
+});
+if(window.claude?.use)Promise.all([claude.use('db'),claude.use('assets')]).then(([d,a])=>{
+  db=d;assets=a;if(!db)return;
+  db.doc('album/orden').onSnapshot(s=>{
+    if(s.exists){cfg=JSON.parse(JSON.stringify(s.data()));armar()}
+    if(assets&&!s.metadata.fromCache)$('panel').hidden=false;
+  },()=>{});
+}).catch(()=>{});
+$('cerrar').onclick=()=>$('visor').close();
+$('tira').onclick=e=>{if(e.target.tagName!=='IMG')$('visor').close()};
+
+// Descargar: dentro de Claude se pide permiso a la app; en un hosting propio baja directo.
+const enClaude=!!window.claude?.use;
+const descargas=enClaude?claude.use('downloads').catch(()=>null):Promise.resolve(null);
+function sinDescarga(){
+  $('bajar').hidden=true;$('bajar').style.display='none';$('pista').hidden=false;
+  $('pista').textContent=matchMedia('(pointer:coarse)').matches?'Mantén presionada la foto para guardarla':'Haz clic derecho en la foto para guardarla';
+}
+if(enClaude)descargas.then(d=>d||sinDescarga());
+$('bajar').onclick=async()=>{
+  const f=vista[pos],b=$('bajar'),nombre=`${document.title} - ${f.d}`.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\\/:*?"<>|]+/g,' ').replace(/\s+/g,' ').trim()+'.jpg';
+  let texto='Foto descargada';
+  b.ariaBusy='true';$('btxt').textContent='Preparando…';
+  try{
+    if(enClaude){
+      const d=await descargas;if(!d)return;
+      const res=await fetch(src(f,'g'));if(!res.ok)throw new Error('foto');
+      await d.save({filename:nombre,data:await res.blob()});
+    }else{
+      const a=document.createElement('a');a.href=src(f,'g');a.download=nombre;$('visor').append(a);a.click();a.remove();
+    }
+  }catch(e){
+    texto=e?.code==='declined'?'Descargar foto':'Intenta de nuevo';
+    if(['unavailable','host_unavailable','not_granted','capability_disabled','capability_removed'].includes(e?.code))sinDescarga();
+  }finally{b.ariaBusy='false';$('btxt').textContent=texto}
+};
+$('ant').onclick=()=>ir(pos-1);$('sig').onclick=()=>ir(pos+1);
+$('visor').addEventListener('close',()=>{document.body.style.overflow=''});
+$('visor').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();ir(pos-1)}if(e.key==='ArrowRight'){e.preventDefault();ir(pos+1)}});
+let t;$('tira').addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{pos=Math.round($('tira').scrollLeft/$('tira').clientWidth);estado()},90)});
+new ResizeObserver(()=>{if(numCols()!==cols)pintar();if($('visor').open)ir(pos,false)}).observe($('muro'));
+armar();
+}</script></body></html>
